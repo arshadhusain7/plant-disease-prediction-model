@@ -15,7 +15,7 @@ print("GPUs        :", tf.config.list_physical_devices('GPU'))
 # Mixed precision — faster training on GPU, no accuracy loss
 tf.keras.mixed_precision.set_global_policy('mixed_float16')
 
-IMG_SIZE    = (128, 128)
+IMG_SIZE    = (256, 256)
 BATCH_SIZE  = 32
 EPOCHS      = 50
 NUM_CLASSES = 23
